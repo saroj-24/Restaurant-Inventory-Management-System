@@ -1,0 +1,21 @@
+{
+  "name": "restaurant-inventory",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "seed": "cd backend && pnpm run seed",
+    "backend": "cd backend && pnpm run dev",
+    "mobile": "cd mobile && pnpm run start",
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.15.13",
+    "@react-navigation/native": "^7.2.4",
+    "@react-navigation/native-stack": "^7.14.14"
+  },
+  "devDependencies": {
+    "@react-native-community/cli": "^20.1.3"
+  }
+}
